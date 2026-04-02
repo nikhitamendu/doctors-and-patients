@@ -5,16 +5,7 @@ export default function Home() {
   return (
     <div className="home-container">
       
-      {/* Navbar */}
-      <nav className="navbar">
-        <h2 className="logo">HealthCare+</h2>
-        <ul className="nav-links">
-          <li>Home</li>
-          <li>Doctors</li>
-          <li>Patients</li>
-          <li>Contact</li>
-        </ul>
-      </nav>
+     
 
       {/* Hero Section */}
       <section className="hero">

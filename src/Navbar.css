@@ -1,27 +1,21 @@
 /* Navbar container */
 .navbar {
   display: flex;
-  justify-content: space-between;
+  justify-content: center;
   align-items: center;
   background: #0077b6;
-  padding: 15px 40px;
+  padding: 15px 20px;
+  gap: 30px;
   flex-wrap: wrap;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
 }
 
-/* Logo (optional if you add later) */
-.navbar::before {
-  content: "HealthCare+";
-  color: white;
-  font-size: 1.4rem;
-  font-weight: bold;
-}
-
-/* Links container */
+/* Links */
 .navbar a {
-  color: white;
   text-decoration: none;
-  margin-left: 25px;
+  color: white;
   font-size: 1rem;
+  font-weight: 500;
   position: relative;
   transition: 0.3s;
 }
@@ -47,22 +41,19 @@
   width: 100%;
 }
 
+/* Active link (optional if using NavLink later) */
+.navbar a.active {
+  color: #90e0ef;
+}
+
 /* Responsive */
 @media (max-width: 768px) {
   .navbar {
-    justify-content: center;
     gap: 15px;
-    padding: 15px;
+    padding: 10px;
   }
 
   .navbar a {
-    margin: 5px 10px;
     font-size: 0.9rem;
-  }
-
-  .navbar::before {
-    width: 100%;
-    text-align: center;
-    margin-bottom: 10px;
   }
 }
