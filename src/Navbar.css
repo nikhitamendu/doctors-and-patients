@@ -1,0 +1,68 @@
+/* Navbar container */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #0077b6;
+  padding: 15px 40px;
+  flex-wrap: wrap;
+}
+
+/* Logo (optional if you add later) */
+.navbar::before {
+  content: "HealthCare+";
+  color: white;
+  font-size: 1.4rem;
+  font-weight: bold;
+}
+
+/* Links container */
+.navbar a {
+  color: white;
+  text-decoration: none;
+  margin-left: 25px;
+  font-size: 1rem;
+  position: relative;
+  transition: 0.3s;
+}
+
+/* Hover effect */
+.navbar a:hover {
+  color: #caf0f8;
+}
+
+/* Underline animation */
+.navbar a::after {
+  content: "";
+  position: absolute;
+  width: 0%;
+  height: 2px;
+  background: #caf0f8;
+  left: 0;
+  bottom: -5px;
+  transition: 0.3s;
+}
+
+.navbar a:hover::after {
+  width: 100%;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .navbar {
+    justify-content: center;
+    gap: 15px;
+    padding: 15px;
+  }
+
+  .navbar a {
+    margin: 5px 10px;
+    font-size: 0.9rem;
+  }
+
+  .navbar::before {
+    width: 100%;
+    text-align: center;
+    margin-bottom: 10px;
+  }
+}

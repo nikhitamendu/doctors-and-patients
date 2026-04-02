@@ -1,0 +1,65 @@
+/* Page container */
+.patients-container {
+  padding: 40px;
+  background: #f4f9ff;
+  min-height: 100vh;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* Title */
+.title {
+  text-align: center;
+  color: #023e8a;
+  margin-bottom: 30px;
+  font-size: 2rem;
+}
+
+/* Cards layout */
+.card-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+}
+
+/* Patient card */
+.patient-card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+/* Hover effect */
+.patient-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.2);
+}
+
+/* Name */
+.patient-card h2 {
+  color: #0077b6;
+  margin-bottom: 10px;
+}
+
+/* Text */
+.patient-card p {
+  margin: 6px 0;
+  color: #444;
+}
+
+/* Highlight labels */
+.patient-card strong {
+  color: #023e8a;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .patients-container {
+    padding: 20px;
+  }
+
+  .title {
+    font-size: 1.5rem;
+  }
+}
